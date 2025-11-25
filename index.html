@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Refugee Crisis Links</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+    }
+    header {
+      background: #2a4d69;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 1.8rem;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+      cursor: pointer;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 15px;
+    }
+    .card-content h3 {
+      margin: 0 0 10px;
+      color: #2a4d69;
+    }
+    .card-content p {
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>Refugee Crisis Interactive Website</header>
+
+  <h2 style="text-align:center; margin-top:20px; font-size:2.5rem;">Welcome to our website!</h2>
+
+  <div class="container">
+    <button class="card" onclick="window.location.href='https://darshith-67.github.io/Refugee-Crisis-in-Argentina/'">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Flag_of_Argentina.svg" alt="Argentina" />
+      <div class="card-content">
+        <h3>Argentina</h3>
+        <p>Learn about the refugee crisis in Argentina.</p>
+      </div>
+    </button>
+
+    <button class="card" onclick="window.location.href='https://darshith-67.github.io/Refugee-Crisis-in-India/'">
+      <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg" alt="India" />
+      <div class="card-content">
+        <h3>India</h3>
+        <p>Explore information on refugee issues in India.</p>
+      </div>
+    </button>
+
+    <button class="card" onclick="window.location.href='https://darshith-67.github.io/Refugee-Crisis-in-Sri-Lanka/'">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Flag_of_Sri_Lanka.svg" alt="Sri Lanka" />
+      <div class="card-content">
+        <h3>Sri Lanka</h3>
+        <p>Discover details about Sri Lanka's refugee situation.</p>
+      </div>
+    </button>
+  </div>
+
+  <p style="text-align:center; margin:30px 0; font-weight:bold;">Prepared by Bhavik, Darshith, Havisa, Jayanth, Leyshya, Manish, Manvitha, Rushil, Teja</p>
+</body>
+</html>
